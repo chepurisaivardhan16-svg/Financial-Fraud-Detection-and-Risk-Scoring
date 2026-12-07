@@ -1,0 +1,11 @@
+
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+
+# Dataset files
+*.csv
+
+# Temporary files
+*.tmp
